@@ -24,4 +24,5 @@ cmake-build-*/
 
 # IntelliJ build output
 out/
+/.idea
 *.lnk
