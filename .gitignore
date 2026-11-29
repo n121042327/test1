@@ -10,3 +10,19 @@ $RECYCLE.BIN/
 
 # Windows shortcuts
 *.lnk
+
+### JetBrains
+# JetBrains IDE directory
+.idea/
+
+# CMake build directories
+cmake-build-*/
+
+# File-based project format
+*.iws
+*.iml
+
+# IntelliJ build output
+out/
+/.idea
+*.lnk
