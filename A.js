@@ -34,3 +34,5 @@ console.log(`my name is ${alih5}`)
 console.log(`my name is ${alih5}`)
 console.log(`my name is ${alih5}`)
 console.log(`my name is ${alih5}`)
+
+console.log(`my name is wechat`)
